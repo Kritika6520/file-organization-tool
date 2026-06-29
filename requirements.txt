@@ -1,0 +1,4 @@
+# Standard Library Only
+
+No external packages required.
+Python 3.10+
